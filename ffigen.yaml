@@ -1,0 +1,19 @@
+# Run with `dart run ffigen --config ffigen.yaml`.
+name: RLottieBindings
+description: |
+  Bindings for `src/r_lottie.h`.
+
+  Regenerate bindings with `dart run ffigen --config ffigen.yaml`.
+output: 'lib/r_lottie_bindings_generated.dart'
+headers:
+  entry-points:
+    - 'src/r_lottie.h'
+  include-directives:
+    - 'src/r_lottie.h'
+preamble: |
+  // ignore_for_file: always_specify_types
+  // ignore_for_file: camel_case_types
+  // ignore_for_file: non_constant_identifier_names
+comments:
+  style: any
+  length: full
